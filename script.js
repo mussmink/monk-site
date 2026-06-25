@@ -43,9 +43,9 @@ document.addEventListener('DOMContentLoaded', () => {
   const nav = document.querySelector('.nav');
   window.addEventListener('scroll', () => {
     if (window.scrollY > 50) {
-      nav.style.background = 'rgba(10, 10, 10, 0.95)';
+      nav.style.background = 'rgba(8, 8, 14, 0.95)';
     } else {
-      nav.style.background = 'rgba(10, 10, 10, 0.7)';
+      nav.style.background = 'rgba(8, 8, 14, 0.7)';
     }
   });
 });
